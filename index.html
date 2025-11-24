@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helados Delicia - Los Mejores Helados Artesanales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🍦 Helados Delicia</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sabores">Sabores</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with 3D Ice Cream -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="title-animate">Los Mejores Helados Artesanales</h1>
+                <p class="subtitle-animate">Sabores únicos que te harán sonreír</p>
+                <button class="cta-button">Descubre Nuestros Sabores</button>
+            </div>
+            <div class="hero-3d">
+                <canvas id="iceCreamCanvas"></canvas>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Desliza</span>
+            <div class="arrow-down"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-card">
+                <div class="feature-icon">🌱</div>
+                <h3>100% Natural</h3>
+                <p>Ingredientes frescos y naturales</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>Sabores Únicos</h3>
+                <p>Más de 30 sabores artesanales</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">❤️</div>
+                <h3>Hecho con Amor</h3>
+                <p>Recetas tradicionales</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flavors Section -->
+    <section id="sabores" class="flavors">
+        <div class="container">
+            <h2 class="section-title">Nuestros Sabores</h2>
+            <div class="flavor-grid">
+                <div class="flavor-card">
+                    <div class="flavor-image chocolate"></div>
+                    <h3>Chocolate Intenso</h3>
+                    <p>Chocolate belga de primera calidad</p>
+                    <span class="price">$3.50</span>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-image vanilla"></div>
+                    <h3>Vainilla Premium</h3>
+                    <p>Vainilla de Madagascar</p>
+                    <span class="price">$3.50</span>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-image strawberry"></div>
+                    <h3>Fresa Natural</h3>
+                    <p>Fresas frescas de temporada</p>
+                    <span class="price">$3.50</span>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-image mint"></div>
+                    <h3>Menta con Chips</h3>
+                    <p>Menta refrescante y chocolate</p>
+                    <span class="price">$3.50</span>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-image caramel"></div>
+                    <h3>Caramelo Salado</h3>
+                    <p>Dulce y salado perfecto</p>
+                    <span class="price">$3.80</span>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-image pistachio"></div>
+                    <h3>Pistacho</h3>
+                    <p>Pistachos sicilianos</p>
+                    <span class="price">$4.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Nuestra Historia</h2>
+                    <p>Desde 1985, hemos estado creando los helados más deliciosos de la ciudad. Nuestra pasión por la calidad y el sabor nos ha convertido en la heladería favorita de miles de familias.</p>
+                    <p>Utilizamos solo ingredientes naturales y recetas tradicionales para crear experiencias inolvidables en cada cucharada.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>38+</h3>
+                        <p>Años de experiencia</p>
+                    </div>
+                    <div class="stat">
+                        <h3>30+</h3>
+                        <p>Sabores únicos</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>Ingredientes naturales</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Encuéntranos</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Calle Principal 123, Centro</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">⏰</span>
+                        <div>
+                            <h4>Horario</h4>
+                            <p>Lun-Dom: 10:00 - 22:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@heladosdelicia.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Tu nombre" required>
+                    <input type="email" placeholder="Tu email" required>
+                    <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                    <button type="submit" class="cta-button">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Helados Delicia. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
